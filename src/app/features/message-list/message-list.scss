@@ -1,0 +1,5 @@
+.messages { list-style:none; margin:0; padding:1rem; overflow:auto; flex:1; }
+.messages li { margin-bottom:.35rem; }
+.timeStamp { color:#888; font-size:.8rem; margin-right:.5rem; }
+.sender { font-weight:600; margin-right:.5rem; }
+.message.system { color:#555; font-style:italic; }

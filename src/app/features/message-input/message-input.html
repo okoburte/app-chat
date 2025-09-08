@@ -1,0 +1,8 @@
+<form #form="ngForm" (ngSubmit)="onSubmit(form)" class="msg-form">
+  <input name="text" [(ngModel)]="model.message" required minlength="1" placeholder="Écrire un message…" #message="ngModel" />
+  <button type="submit" [disabled]="form.invalid">Envoyer</button>
+  <button type="button" (click)="logout.emit()">Quitter</button>
+</form>
+@if(message.invalid && (message.dirty || message.touched)) {
+    <small class="err">Message requis</small>
+}

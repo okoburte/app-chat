@@ -1,0 +1,19 @@
+<form #form="ngForm" (ngSubmit)="onSubmit(form)" class="card">
+    <h2>Rejoindre le chat</h2>
+
+    <div class="field">
+        <label for="pseudo">Pseudo</label>
+        <input id="pseudo" name="pseudo" [(ngModel)]="model.pseudo" required minlength="2" #pseudo="ngModel" />
+        @if (pseudo.invalid && (pseudo.dirty || pseudo.touched)) {
+        <small class="error">
+            @if (pseudo.errors?.['required']) {
+            <span>Requis</span>
+            }
+            @if (pseudo.errors?.['minlength']) {
+            <span>Au moins 2 caractères</span>
+            }
+        </small>
+        }
+    </div>
+    <button type="submit" [disabled]="form.invalid">Entrer</button>
+</form>

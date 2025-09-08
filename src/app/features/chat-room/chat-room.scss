@@ -1,0 +1,4 @@
+.layout { display: grid; grid-template-columns: 220px 1fr; gap: 1rem; padding: 1rem; }
+aside, main { background:#fff; border-radius:.75rem; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+aside { padding: .75rem; }
+main { display:flex; flex-direction:column; min-height: 60vh; }

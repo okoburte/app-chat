@@ -1,0 +1,7 @@
+<div class="layout">
+  <aside><app-user-list [users]="users"></app-user-list></aside>
+  <main>
+    <app-message-list [events]="events"></app-message-list>
+    <app-message-input (send)="onSend($event)" (logout)="onLogout()"></app-message-input>
+  </main>
+</div>

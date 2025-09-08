@@ -1,0 +1,16 @@
+<ul>
+    @for (e of events; track $index) {
+    <li>
+        <span class="timeStamp">{{ e.at | timeAgo }}</span>
+        <span class="sender">{{ e.pseudo }}</span>
+        <span class="message" [class.system]="e.status !== 0">
+            @if(e.status === 0){
+            {{ e.message }}
+            }
+            @else {
+            a {{ e.status | statusLabel }} : {{ e.message }}
+            }
+        </span>
+    </li>
+    }
+</ul>
